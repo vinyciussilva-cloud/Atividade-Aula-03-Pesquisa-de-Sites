@@ -1,5 +1,4 @@
 <div>
-  align="center">
 
 # 🎨 ATIVIDADE AULA 03 - 🌐 PESQUISA DE SITES
 
